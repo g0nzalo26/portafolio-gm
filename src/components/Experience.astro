@@ -1,0 +1,34 @@
+---
+import ExperienceItem from "./ExperienceItem.astro";
+
+const EXPERIENCE = [
+        {
+            date: "Enero 2023 - Presente",
+            title: "Soporte TI | Freelance",
+            description:
+                "Prestación de servicios de soporte técnico, incluyendo instalación y configuración de software con licencias OEM, mantenimiento preventivo y correctivo de equipos, diagnóstico de incidencias de hardware y software, además de asesoramiento en adquisición de equipos y componentes.",
+        },
+        {
+            date: "Mayo 2025 | Junio 2025",
+            title: "Soporte TI | Enerlink Chile",
+            description:
+                "Responsable de brindar soporte a usuarios en hardware y software, gestionando credenciales y permisos en sistemas internos. Encargado de la mantención preventiva de equipos mediante revisión, limpieza y conexión de dispositivos, garantizando la continuidad operativa.",
+        },
+        {
+            date: "Enero 2024 | Marzo 2024",
+            title: "Desarrollador Móvil | Jarbit Automation",
+            description:
+                "Práctica profesional en desarrollo de software, participando en el diseño e implementación de la aplicación móvil Tax Planner para gestión de documentos financieros. Responsable de conexión con APIs (ApiGateWay), selección de tecnologías, diseño de UI/UX y programación de funcionalidades, con procesamiento de datos para cálculos tributarios y mejoras continuas.",
+        },
+];
+---
+
+<ol class="relative border-s border-gray-200 dark:border-gray-700">
+    {
+        EXPERIENCE.map((exp) => (
+            <li class="mb-10 ms-4">
+                <ExperienceItem {...exp} />
+            </li>
+        ))
+    }
+</ol>
